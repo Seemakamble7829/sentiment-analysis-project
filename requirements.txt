@@ -1,0 +1,13 @@
+pandas
+numpy
+nltk
+scikit-learn
+# Use the CPU-only TensorFlow wheel which is more likely to install on student machines.
+# If you have a compatible GPU and want GPU support, replace the line below with 'tensorflow'
+tensorflow-cpu
+streamlit
+matplotlib
+seaborn
+wordcloud
+scipy
+scikit-image
